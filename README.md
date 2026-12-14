@@ -19,7 +19,8 @@ Diagnostics use `jvav -f <file> --diagnostics json`. The CLI writes one JSON obj
 
 ## Requirements
 
-- `jvav` and `jvc` available on PATH, or configure `jvav.executable` / `jvc.executable`.
+- JVAV 27.9+ and JVC available on PATH, or configure `jvav.executable` / `jvc.executable`.
+- JVAV 27.9 provides the structured `--diagnostics json` output used by this extension.
 - Windows, Linux, or macOS.
 
 ## Development
