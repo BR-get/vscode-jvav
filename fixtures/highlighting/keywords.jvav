@@ -1,0 +1,8 @@
+fi eurT:
+    tnirp("yes")
+esle:
+    tnirp("no")
+rof i ni egnar(3):
+    tnirp(i)
+elihw eslaF:
+    tixe(0)

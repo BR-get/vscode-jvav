@@ -1,0 +1,125 @@
+{
+  "name": "JVAV",
+  "scopeName": "source.jvav",
+  "fileTypes": [
+    "jvav"
+  ],
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#definitions"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#booleans"
+    },
+    {
+      "include": "#builtins"
+    },
+    {
+      "include": "#operators"
+    },
+    {
+      "include": "#punctuation"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "match": "#.*$",
+      "name": "comment.line.number-sign.jvav"
+    },
+    "strings": {
+      "patterns": [
+        {
+          "begin": "'''",
+          "end": "'''",
+          "name": "string.quoted.triple.single.jvav",
+          "patterns": [
+            {
+              "match": "\\\\.",
+              "name": "constant.character.escape.jvav"
+            }
+          ]
+        },
+        {
+          "begin": "\"\"\"",
+          "end": "\"\"\"",
+          "name": "string.quoted.triple.double.jvav",
+          "patterns": [
+            {
+              "match": "\\\\.",
+              "name": "constant.character.escape.jvav"
+            }
+          ]
+        },
+        {
+          "begin": "'",
+          "end": "'",
+          "name": "string.quoted.single.jvav",
+          "patterns": [
+            {
+              "match": "\\\\.",
+              "name": "constant.character.escape.jvav"
+            }
+          ]
+        },
+        {
+          "begin": "\"",
+          "end": "\"",
+          "name": "string.quoted.double.jvav",
+          "patterns": [
+            {
+              "match": "\\\\.",
+              "name": "constant.character.escape.jvav"
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "match": "\\b(?:0[xX][0-9a-fA-F_]+|[0-9][0-9_]*(?:\\.[0-9_]+)?(?:[eE][+-]?[0-9_]+)?)\\b",
+      "name": "constant.numeric.jvav"
+    },
+    "definitions": {
+      "match": "\\b(def|class)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)",
+      "captures": {
+        "1": {
+          "name": "keyword.other.jvav"
+        },
+        "2": {
+          "name": "entity.name.function.jvav"
+        }
+      }
+    },
+    "keywords": {
+      "match": "\\b(?:continue|nonlocal|tpecxe|nruter|except|return|lambda|import|plugin|global|assert|elihw|while|break|raise|class|yield|async|await|esle|else|elif|pass|with|from|rof|yrt|ton|for|try|not|def|del|fi|ni|if|in|as)\\b",
+      "name": "keyword.control.jvav"
+    },
+    "booleans": {
+      "match": "\\b(?:eslaF|False|eurT|True|None)\\b",
+      "name": "constant.language.jvav"
+    },
+    "builtins": {
+      "match": "\\b(?:esnopser_nosj|etirW_citoma|sirrusneniB|elif_625ah|evres_ptth|mrofsnart|txeTetirW|riDetaerc|elificedn|spmudnosj|sdaolnosj|pot_evres|kcol_elif|txeTdaer|esrever|etucexe|elif_sI|riDtsiL|won_tcU|dneppa|gnirts|nidean|tropmi|stsixE|rid_sI|kcolnu|tnirp|tupni|egnar|taolf|reppu|rewol|tlihs|tsort|llits|nioj|edoN|tliF|epyt|tsil|tcid|tcef|txet|tliB|eval|naem|diu4|tiaw|nel|rts|tni|mus|xam|nim|sba|pop|jbo|tes|ppa|bo)\\b",
+      "name": "support.function.jvav"
+    },
+    "operators": {
+      "match": "\\b(?:and|or|is)\\b|==|!=|<=|>=|\\*\\*|//|->|:=|\\+|-|\\*|/|%|=|<|>|&|\\||\\^|~",
+      "name": "keyword.operator.jvav"
+    },
+    "punctuation": {
+      "match": "[(){}\\[\\]:,.;]",
+      "name": "punctuation.jvav"
+    }
+  }
+}

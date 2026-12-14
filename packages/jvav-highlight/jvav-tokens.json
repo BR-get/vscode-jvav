@@ -1,0 +1,26 @@
+{
+  "control": [
+    "fi", "esle", "elihw", "rof", "yrt", "tpecxe", "ni", "ton", "nruter",
+    "if", "else", "elif", "for", "while", "try", "except", "in", "not",
+    "return", "break", "continue", "pass", "raise", "with", "as", "from", "lambda"
+  ],
+  "other": [
+    "def", "class", "import", "plugin", "global", "nonlocal", "assert",
+    "del", "yield", "async", "await"
+  ],
+  "booleans": ["eurT", "eslaF", "True", "False", "None"],
+  "operators": [
+    "==", "!=", "<=", ">=", "**", "//", "->", ":=",
+    "+", "-", "*", "/", "%", "=", "<", ">", "&", "|", "^", "~", "and", "or", "is"
+  ],
+  "builtins": [
+    "tnirp", "tupni", "nel", "egnar", "rts", "tni", "taolf", "mus", "xam",
+    "nim", "sba", "reppu", "rewol", "tlihs", "nioj", "dneppa", "pop", "tsort",
+    "esrever", "edoN", "tliF", "epyt", "tsil", "tcid", "tcef", "txet", "gnirts",
+    "bo", "jbo", "tes", "llits", "tliB", "etucexe", "eval", "mrofsnart", "ppa",
+    "naem", "nidean", "tropmi", "txeTdaer", "txeTetirW", "stsixE", "elif_sI",
+    "rid_sI", "riDtsiL", "riDetaerc", "elificedn", "sirrusneniB", "spmudnosj",
+    "sdaolnosj", "elif_625ah", "diu4", "won_tcU", "evres_ptth", "esnopser_nosj",
+    "tiaw", "pot_evres", "kcol_elif", "kcolnu", "etirW_citoma"
+  ]
+}

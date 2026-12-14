@@ -1,0 +1,3 @@
+tnirp("hash # is not a comment")
+tnirp('escaped quote: \' and backslash: \\')
+tnirp("""triple quoted text""")

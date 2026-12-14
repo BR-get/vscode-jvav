@@ -1,0 +1,94 @@
+{
+  "name": "jvav-vscode",
+  "displayName": "JVAV",
+  "description": "JVAV language support, diagnostics, and JVC comments",
+  "version": "0.1.0",
+  "publisher": "BR-get",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BR-get/vscode-jvav.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Programming Languages", "Other"],
+  "activationEvents": [
+    "onLanguage:jvav",
+    "onCommand:jvav.runFile",
+    "onCommand:jvav.diagnostics",
+    "onCommand:jvc.init",
+    "onCommand:jvc.addCommentAtCursor",
+    "onCommand:jvc.openWebUI"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "jvav",
+        "aliases": ["JVAV"],
+        "extensions": [".jvav"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "jvav",
+        "scopeName": "source.jvav",
+        "path": "./syntaxes/jvav.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "jvav",
+        "path": "./snippets/jvav.json"
+      }
+    ],
+    "commands": [
+      { "command": "jvav.runFile", "title": "JVAV: Run Current File" },
+      { "command": "jvav.diagnostics", "title": "JVAV: Run Diagnostics" },
+      { "command": "jvc.init", "title": "JVC: Init" },
+      { "command": "jvc.addCommentAtCursor", "title": "JVC: Comment at Cursor" },
+      { "command": "jvc.openWebUI", "title": "JVC: Open Web UI" }
+    ],
+    "configuration": {
+      "title": "JVAV",
+      "properties": {
+        "jvav.executable": {
+          "type": "string",
+          "default": "jvav",
+          "description": "Path or command name for the JVAV runtime."
+        },
+        "jvc.executable": {
+          "type": "string",
+          "default": "jvc",
+          "description": "Path or command name for the JVC CLI."
+        },
+        "jvc.author": {
+          "type": "string",
+          "default": "vscode-user",
+          "description": "Author name used by JVC: Comment at Cursor."
+        },
+        "jvc.webPort": {
+          "type": "number",
+          "default": 8765,
+          "description": "Local port used by JVC: Open Web UI."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "npm run build:highlight && tsc -p tsconfig.json",
+    "build:highlight": "npm --prefix packages/jvav-highlight run build",
+    "test": "npm run build:highlight && node --test packages/jvav-highlight/tests/*.test.mjs",
+    "test:extension": "node scripts/runExtensionTests.mjs",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^2.4.0",
+    "@vscode/vsce": "^3.0.0",
+    "typescript": "^5.5.0"
+  }
+}

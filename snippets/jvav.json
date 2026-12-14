@@ -1,0 +1,27 @@
+{
+  "JVC Init": {
+    "prefix": "jvcinit",
+    "body": ["jvc init"],
+    "description": "Initialize .jvav-comments in the current workspace"
+  },
+  "JVC Add Comment": {
+    "prefix": "jvcadd",
+    "body": ["jvc add --file ${1:README.md} --message \"${2:说明}\" --author ${3:tester}"],
+    "description": "Create a JVC thread and first comment"
+  },
+  "JVC List": {
+    "prefix": "jvclist",
+    "body": ["jvc list"],
+    "description": "List JVC comments"
+  },
+  "JVC Web": {
+    "prefix": "jvcweb",
+    "body": ["jvc web"],
+    "description": "Start the JVC WebUI in the foreground"
+  },
+  "JVAV Run File": {
+    "prefix": "jvavrun",
+    "body": ["jvav -f ${1:script.jvav}"],
+    "description": "Run a JVAV file"
+  }
+}
