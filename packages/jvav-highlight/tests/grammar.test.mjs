@@ -24,6 +24,10 @@ function inGrammar(value) {
 }
 
 test('every token set is represented in TextMate grammar', () => {
+  assert.ok(tokens.builtins.length >= 300, `expected a broad builtin list, got ${tokens.builtins.length}`);
+  for (const required of ['stsilD', 'stsilDrekrowt', 'elif_625ah', 'kcol_elif', 'txeTdaer']) {
+    assert.ok(tokens.builtins.includes(required), `${required} missing from symbols`);
+  }
   for (const key of ['control', 'other', 'booleans', 'operators', 'builtins']) {
     for (const value of tokens[key]) {
       assert.ok(inGrammar(value), `${key}: ${value} missing from grammar`);
