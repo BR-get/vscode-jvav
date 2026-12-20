@@ -2,9 +2,9 @@
   "name": "jvav-vscode",
   "displayName": "JVAV",
   "description": "JVAV language support, diagnostics, and JVC comments",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "BR-get",
-  "license": "Apache-2.0",
+  "license": "LicenseRef-MITNC-1.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/BR-get/vscode-jvav.git"

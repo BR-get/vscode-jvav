@@ -1,6 +1,7 @@
 {
   "name": "@jvav/highlight",
   "version": "0.1.0",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "JVAV syntax highlighting tokenizer",
   "type": "module",
   "main": "./dist/cjs/index.js",

@@ -52,4 +52,4 @@ npm run test:extension
 
 ## License
 
-Apache-2.0.
+MIT + NO CLAUDE License (MITNC-1.0), SPDX `LicenseRef-MITNC-1.0`. See `LICENSE`.
